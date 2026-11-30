@@ -1,5 +1,5 @@
 {
-  "updated_at": "23 Nov 2026 17:35 UTC",
+  "updated_at": "30 Nov 2026 18:37 UTC",
   "universe_as_of": "2026-07-14",
   "companies": [
     {
@@ -62,7 +62,7 @@
       "ticker": "ADI",
       "name": "Analog Devices",
       "sector": "Information Technology",
-      "coverage_pct": 0.88,
+      "coverage_pct": 0.91,
       "years_covered": 10
     },
     {
